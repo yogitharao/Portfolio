@@ -1,0 +1,24 @@
+body {
+                font-family: "Poppins" , sans-serif;
+                
+                font-style: normal;                
+            }
+
+           
+                
+            
+            .navbar{
+                display:flex;
+                align-items: center;
+                height: 70px;
+                padding: 0px 100px;
+            }
+            .logo{
+                width: 40%;
+            }
+            .menu-bar{
+                width: 60%;
+                list-style: none;
+                display: flex;
+                justify-content: space-around;
+            }

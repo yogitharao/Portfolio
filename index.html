@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yogitharao D | Portfolio</title>
+
+<style>
+:root {
+    --bg: #f6f7fb;
+    --text: #222;
+    --card: #ffffff;
+    --primary: #4f46e5;
+    --accent: #22c55e;
+}
+
+body.dark {
+    --bg: #0f172a;
+    --text: #e5e7eb;
+    --card: #1e293b;
+    --primary: #818cf8;
+    --accent: #4ade80;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: var(--card);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+}
+
+nav h2 {
+    color: var(--primary);
+    margin: 0;
+}
+
+nav .right a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+}
+
+.toggle {
+    cursor: pointer;
+    padding: 6px 12px;
+    background: var(--primary);
+    color: white;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero-text span {
+    color: var(--primary);
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero-text button {
+    padding: 12px 22px;
+    border: none;
+    background: var(--accent);
+    color: #000;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hero img {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--primary);
+}
+
+/* SECTION */
+section {
+    padding: 60px 10%;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: var(--primary);
+}
+
+.card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* SKILLS */
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.skill {
+    background: var(--primary);
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* PROJECTS */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid var(--accent);
+}
+
+/* CONTACT */
+.contact p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--primary);
+    color: white;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero img {
+        margin-top: 30px;
+    }
+
+    nav .right a {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Yogitharao</h2>
+    <div class="right">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <span class="toggle" onclick="toggleDark()">🌙</span>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-text">
+        <h1>Hi, I'm <span>Yogitharao D</span></h1>
+        <p>Student | Aspiring Web Developer</p>
+        <button>Download Resume</button>
+    </div>
+
+    <!-- Replace image link -->
+    <img src="c:\Users\Yogitharao\Downloads\99250040856.png" alt="Profile">
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="card">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I am a passionate student learning web development.
+            I love building clean, modern, and responsive websites using HTML and CSS.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Python</div>
+        <div class="skill">Problem Solving</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio using HTML & CSS.</p>
+        </div>
+        <div class="project">
+            <h3>Calculator</h3>
+            <p>Simple calculator using basic web technologies.</p>
+        </div>
+        <div class="project">
+            <h3>Library website</h3>
+            <p>Library website using javascript API</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="card contact">
+        <h2 class="section-title">Contact</h2>
+        <p>📧 Email: yogitharao2008@gmail.com</p>
+        <p>📞 Phone: +91 9948222008</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Yogitharao| Portfolio
+</footer>
+
+<script>
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
